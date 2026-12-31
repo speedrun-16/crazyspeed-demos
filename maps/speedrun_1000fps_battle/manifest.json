@@ -1,7 +1,36 @@
 {
   "map": "speedrun_1000fps_battle",
-  "updatedAt": "2026-09-21T00:00:15.953Z",
+  "updatedAt": "2026-12-31T06:00:00.077Z",
   "runs": [
+    {
+      "uid": "BZPH1HV93",
+      "rid": 103235,
+      "hash": "bd8d41eb9fdce1db780fc4ada5390b91eb1a739f9ee9ebcf610776d32fdd03b8",
+      "t": 4091,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-12-31T01:42:27.000Z",
+      "zip": "00004091_STEAM_0_1_155808091_20261231-014227.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_1000fps_battle-20261231-#BZPH1HV93.dem",
+          "off": 77,
+          "size": 98945
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_1000fps_battle-20261231-#BZPH1HV93.analysis.json",
+          "off": 99109,
+          "size": 13309
+        },
+        {
+          "type": "replay",
+          "name": "103235.replay.xz",
+          "off": 112464,
+          "size": 31024
+        }
+      ]
+    },
     {
       "uid": "MOEB78ZAK",
       "rid": 92643,

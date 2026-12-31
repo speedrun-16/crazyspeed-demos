@@ -6,8 +6,8 @@ Personal best demo archive for this map in the Crazy Speed category.
 
 | Metric | Value |
 | :-- | --: |
-| Archived PBs | 1 |
-| Latest Update | 2026-09-20 |
+| Archived PBs | 2 |
+| Latest Update | 2026-12-31 |
 
 ## Structure
 

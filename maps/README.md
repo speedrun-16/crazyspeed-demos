@@ -7,8 +7,8 @@ Map-level archive directory for the Crazy Speed category.
 | Metric | Value |
 | :-- | --: |
 | Maps | 20 |
-| Archived PBs | 21 |
-| Latest Update | 2026-11-16 |
+| Archived PBs | 22 |
+| Latest Update | 2026-12-31 |
 
 ## Structure
 

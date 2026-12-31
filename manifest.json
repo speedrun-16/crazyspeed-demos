@@ -1,7 +1,7 @@
 {
   "category": 9,
   "categoryName": "Crazy Speed",
-  "updatedAt": "2026-11-16T18:00:14.643Z",
+  "updatedAt": "2026-12-31T06:00:00.077Z",
   "maps": {
     "speedrun_forest": {
       "n": 1,
@@ -34,9 +34,9 @@
       "manifest": "maps/speedrun_grasz_final/manifest.json"
     },
     "speedrun_1000fps_battle": {
-      "n": 1,
-      "best": 4751,
-      "at": "2026-09-20T18:04:50.000Z",
+      "n": 2,
+      "best": 4091,
+      "at": "2026-12-31T01:42:27.000Z",
       "manifest": "maps/speedrun_1000fps_battle/manifest.json"
     },
     "speedrun_tr": {
